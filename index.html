@@ -1,0 +1,2016 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gran Hotel Casablanca | Villa Carlos Paz, Córdoba</title>
+  <meta name="description" content="Hotel 3 estrellas en Villa Carlos Paz. Piscina, desayuno buffet, restaurante. A pasos del Lago San Roque.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --color-sand:        #f5ede0;
+      --color-sand-dark:   #e8d9c5;
+      --color-gold:        #c9a96e;
+      --color-gold-light:  #dfc08d;
+      --color-gold-dark:   #a07840;
+      --color-white:       #ffffff;
+      --color-off-white:   #fdfaf6;
+      --color-deep-blue:   #1a3a4a;
+      --color-teal:        #2b6777;
+      --color-teal-light:  #3a8fa3;
+      --color-dark:        #1c1c1e;
+      --color-gray:        #6b7280;
+      --color-gray-light:  #f0ebe4;
+
+      --font-title:   'Playfair Display', Georgia, serif;
+      --font-body:    'Montserrat', sans-serif;
+
+      --shadow-sm: 0 2px 8px rgba(0,0,0,.08);
+      --shadow-md: 0 6px 24px rgba(0,0,0,.12);
+      --shadow-lg: 0 16px 48px rgba(0,0,0,.18);
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+
+      --transition: .3s ease;
+
+      --container: 1200px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--color-off-white);
+      color: var(--color-dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a  { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-title);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+      color: var(--color-deep-blue);
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--color-gray);
+      max-width: 620px;
+      margin: 0 auto 48px;
+    }
+
+    .section-title.center,
+    .section-subtitle.center { text-align: center; margin-left: auto; margin-right: auto; }
+
+    .divider {
+      width: 56px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));
+      border-radius: 2px;
+      margin: 0 auto 32px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: .88rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--color-gold), var(--color-gold-dark));
+      color: var(--color-white);
+      box-shadow: 0 4px 18px rgba(201,169,110,.45);
+    }
+    .btn-gold:hover {
+      background: linear-gradient(135deg, var(--color-gold-dark), var(--color-gold));
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(201,169,110,.55);
+    }
+
+    .btn-outline-gold {
+      border: 2px solid var(--color-gold);
+      color: var(--color-gold);
+      background: transparent;
+    }
+    .btn-outline-gold:hover {
+      background: var(--color-gold);
+      color: var(--color-white);
+    }
+
+    .btn-white {
+      background: var(--color-white);
+      color: var(--color-deep-blue);
+    }
+    .btn-white:hover {
+      background: var(--color-sand);
+      transform: translateY(-2px);
+    }
+
+    .btn-teal {
+      background: linear-gradient(135deg, var(--color-teal), var(--color-deep-blue));
+      color: var(--color-white);
+      box-shadow: 0 4px 18px rgba(43,103,119,.35);
+    }
+    .btn-teal:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(43,103,119,.45);
+    }
+
+
+    /* ============================================================
+       HEADER
+    ============================================================ */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      transition: background var(--transition), box-shadow var(--transition), padding var(--transition);
+      padding: 20px 0;
+    }
+
+    #header.scrolled {
+      background: rgba(26,58,74,.97);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 24px rgba(0,0,0,.25);
+      padding: 12px 0;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .logo-main {
+      font-family: var(--font-title);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--color-white);
+      letter-spacing: .02em;
+    }
+    .logo-sub {
+      font-size: .65rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--color-gold-light);
+      font-weight: 500;
+    }
+
+    /* Nav */
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .nav a {
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.85);
+      position: relative;
+      transition: color var(--transition);
+    }
+    .nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0; right: 0;
+      height: 2px;
+      background: var(--color-gold);
+      transform: scaleX(0);
+      transition: transform var(--transition);
+    }
+    .nav a:hover { color: var(--color-gold-light); }
+    .nav a:hover::after { transform: scaleX(1); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .header-ig {
+      color: rgba(255,255,255,.8);
+      font-size: 1.2rem;
+      transition: color var(--transition), transform var(--transition);
+    }
+    .header-ig:hover { color: var(--color-gold-light); transform: scale(1.1); }
+
+    .btn-reserve {
+      padding: 10px 22px;
+      font-size: .76rem;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--color-white);
+      border-radius: 2px;
+      transition: all var(--transition);
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(26,58,74,.97);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      font-family: var(--font-title);
+      font-size: 1.8rem;
+      color: var(--color-white);
+      transition: color var(--transition);
+    }
+    .mobile-nav a:hover { color: var(--color-gold-light); }
+    .mobile-nav .btn { margin-top: 8px; }
+
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    #inicio {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(26,58,74,.75) 0%,
+          rgba(26,58,74,.45) 50%,
+          rgba(43,103,119,.35) 100%
+        ),
+        url('https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4623/462322/462322500/image-villa-carlos-paz-gran-hotel-casablanca-1.JPEG') center/cover no-repeat;
+      transform: scale(1.04);
+      animation: heroZoom 20s ease-in-out infinite alternate;
+    }
+
+    @keyframes heroZoom {
+      from { transform: scale(1.04); }
+      to   { transform: scale(1.0); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 780px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(201,169,110,.25);
+      border: 1px solid rgba(201,169,110,.5);
+      color: var(--color-gold-light);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      padding: 7px 16px;
+      border-radius: 50px;
+      margin-bottom: 28px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-title {
+      font-family: var(--font-title);
+      font-size: clamp(2.8rem, 7vw, 5.2rem);
+      font-weight: 700;
+      color: var(--color-white);
+      line-height: 1.1;
+      margin-bottom: 24px;
+      text-shadow: 0 2px 16px rgba(0,0,0,.3);
+    }
+    .hero-title span { color: var(--color-gold-light); }
+
+    .hero-subtitle {
+      font-size: clamp(.95rem, 2vw, 1.15rem);
+      color: rgba(255,255,255,.88);
+      max-width: 600px;
+      margin-bottom: 40px;
+      line-height: 1.75;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,.6);
+      font-size: .68rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      animation: heroScrollBounce 2.4s ease-in-out infinite;
+    }
+    .hero-scroll i { font-size: 1.2rem; }
+
+    @keyframes heroScrollBounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ============================================================
+       STRIP — Check-in / Check-out
+    ============================================================ */
+    #checkin {
+      background: linear-gradient(135deg, var(--color-deep-blue), var(--color-teal));
+      color: var(--color-white);
+      padding: 56px 0;
+    }
+
+    .checkin-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 32px;
+      text-align: center;
+    }
+
+    .checkin-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .checkin-icon {
+      width: 56px;
+      height: 56px;
+      background: rgba(255,255,255,.12);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+      border: 1px solid rgba(201,169,110,.4);
+    }
+
+    .checkin-label {
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--color-gold-light);
+    }
+
+    .checkin-value {
+      font-family: var(--font-title);
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    .checkin-note {
+      font-size: .8rem;
+      color: rgba(255,255,255,.65);
+    }
+
+
+    /* ============================================================
+       INSTALACIONES
+    ============================================================ */
+    #instalaciones {
+      padding: 100px 0;
+      background: var(--color-off-white);
+    }
+
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 28px;
+    }
+
+    .amenity-card {
+      background: var(--color-white);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--color-sand-dark);
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .amenity-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-gold), var(--color-teal));
+      transform: scaleX(0);
+      transition: transform var(--transition);
+    }
+
+    .amenity-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+    .amenity-card:hover::before { transform: scaleX(1); }
+
+    .amenity-icon {
+      width: 68px;
+      height: 68px;
+      background: linear-gradient(135deg, var(--color-sand), var(--color-sand-dark));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 1.6rem;
+      color: var(--color-gold-dark);
+      transition: all var(--transition);
+    }
+
+    .amenity-card:hover .amenity-icon {
+      background: linear-gradient(135deg, var(--color-gold), var(--color-gold-dark));
+      color: var(--color-white);
+    }
+
+    .amenity-name {
+      font-family: var(--font-title);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--color-deep-blue);
+      margin-bottom: 8px;
+    }
+
+    .amenity-desc {
+      font-size: .83rem;
+      color: var(--color-gray);
+      line-height: 1.6;
+    }
+
+
+    /* ============================================================
+       HABITACIONES
+    ============================================================ */
+    #habitaciones {
+      padding: 100px 0;
+      background: var(--color-sand);
+    }
+
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+
+    .room-card {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .room-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .room-img {
+      position: relative;
+      height: 240px;
+      overflow: hidden;
+    }
+
+    .room-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .room-card:hover .room-img img { transform: scale(1.06); }
+
+    .room-badge {
+      position: absolute;
+      top: 16px; left: 16px;
+      background: var(--color-gold);
+      color: var(--color-white);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 50px;
+    }
+
+    .room-body {
+      padding: 28px 28px 32px;
+    }
+
+    .room-name {
+      font-family: var(--font-title);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--color-deep-blue);
+      margin-bottom: 12px;
+    }
+
+    .room-desc {
+      font-size: .88rem;
+      color: var(--color-gray);
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .room-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .room-feature {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: .72rem;
+      font-weight: 600;
+      color: var(--color-teal);
+      background: rgba(43,103,119,.08);
+      padding: 4px 12px;
+      border-radius: 50px;
+    }
+    .room-feature i { font-size: .75rem; }
+
+
+    /* ============================================================
+       TURISMO
+    ============================================================ */
+    #turismo {
+      padding: 100px 0;
+      background: var(--color-off-white);
+    }
+
+    .turismo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .turismo-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      height: 380px;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+    }
+
+    .turismo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .turismo-card:hover img { transform: scale(1.07); }
+
+    .turismo-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(26,58,74,.92) 0%,
+        rgba(26,58,74,.4) 55%,
+        transparent 100%
+      );
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 32px;
+      transition: all var(--transition);
+    }
+
+    .turismo-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(201,169,110,.85);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: var(--color-white);
+      margin-bottom: 14px;
+    }
+
+    .turismo-title {
+      font-family: var(--font-title);
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--color-white);
+      margin-bottom: 10px;
+    }
+
+    .turismo-desc {
+      font-size: .85rem;
+      color: rgba(255,255,255,.82);
+      line-height: 1.65;
+    }
+
+    .turismo-km {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      color: var(--color-gold-light);
+      text-transform: uppercase;
+      margin-top: 12px;
+    }
+
+
+    /* ============================================================
+       CONTACTO
+    ============================================================ */
+    #contacto {
+      padding: 100px 0;
+      background: var(--color-sand);
+    }
+
+    .contacto-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    /* Form */
+    .contact-form {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: 48px 40px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .form-group.full { grid-column: 1 / -1; }
+
+    .form-group label {
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--color-deep-blue);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 13px 18px;
+      border: 1.5px solid var(--color-sand-dark);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: .9rem;
+      color: var(--color-dark);
+      background: var(--color-off-white);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--color-gold);
+      box-shadow: 0 0 0 3px rgba(201,169,110,.18);
+      background: var(--color-white);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 130px; }
+
+    .form-submit {
+      width: 100%;
+      justify-content: center;
+      padding: 16px;
+      font-size: .85rem;
+    }
+
+    /* Contact info */
+    .contact-info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .contact-info-panel .section-title { text-align: left; }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      background: var(--color-white);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition);
+    }
+    .contact-item:hover { transform: translateX(4px); }
+
+    .contact-item-icon {
+      width: 46px;
+      height: 46px;
+      min-width: 46px;
+      background: linear-gradient(135deg, var(--color-gold), var(--color-gold-dark));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      font-size: 1.05rem;
+    }
+
+    .contact-item-body label {
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--color-gold-dark);
+    }
+
+    .contact-item-body p,
+    .contact-item-body a {
+      font-size: .92rem;
+      color: var(--color-deep-blue);
+      margin-top: 2px;
+      line-height: 1.5;
+    }
+    .contact-item-body a:hover { color: var(--color-gold-dark); }
+
+    /* Map */
+    .map-container {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      height: 240px;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    #footer {
+      background: var(--color-deep-blue);
+      color: rgba(255,255,255,.75);
+      padding: 72px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 2fr;
+      gap: 48px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+      margin-bottom: 32px;
+    }
+
+    .footer-brand .logo-main { font-size: 1.5rem; }
+
+    .footer-brand p {
+      font-size: .85rem;
+      line-height: 1.75;
+      margin-top: 14px;
+      color: rgba(255,255,255,.6);
+      max-width: 280px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .footer-social a {
+      width: 38px;
+      height: 38px;
+      background: rgba(255,255,255,.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,.7);
+      font-size: 1rem;
+      transition: all var(--transition);
+      border: 1px solid rgba(255,255,255,.1);
+    }
+    .footer-social a:hover {
+      background: var(--color-gold);
+      color: var(--color-white);
+      border-color: var(--color-gold);
+      transform: translateY(-3px);
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-title);
+      font-size: 1.05rem;
+      color: var(--color-white);
+      margin-bottom: 20px;
+      position: relative;
+      padding-bottom: 12px;
+    }
+    .footer-col h4::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 32px;
+      height: 2px;
+      background: var(--color-gold);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-links a {
+      font-size: .85rem;
+      color: rgba(255,255,255,.6);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color var(--transition), gap var(--transition);
+    }
+    .footer-links a::before {
+      content: '→';
+      font-size: .75rem;
+      color: var(--color-gold);
+    }
+    .footer-links a:hover { color: var(--color-gold-light); gap: 10px; }
+
+    /* Newsletter */
+    .newsletter-form {
+      display: flex;
+      gap: 0;
+      margin-top: 4px;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      padding: 12px 16px;
+      background: rgba(255,255,255,.08);
+      border: 1.5px solid rgba(255,255,255,.15);
+      border-right: none;
+      border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: .84rem;
+      color: var(--color-white);
+      outline: none;
+      transition: border-color var(--transition);
+    }
+    .newsletter-form input::placeholder { color: rgba(255,255,255,.4); }
+    .newsletter-form input:focus { border-color: var(--color-gold); }
+
+    .newsletter-form button {
+      padding: 12px 20px;
+      background: var(--color-gold);
+      color: var(--color-white);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-family: var(--font-body);
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      transition: background var(--transition);
+    }
+    .newsletter-form button:hover { background: var(--color-gold-dark); }
+
+    .newsletter-note {
+      font-size: .75rem;
+      color: rgba(255,255,255,.4);
+      margin-top: 10px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-bottom p {
+      font-size: .8rem;
+      color: rgba(255,255,255,.4);
+    }
+    .footer-bottom a { color: var(--color-gold-light); }
+
+    .footer-stars { color: var(--color-gold); font-size: .9rem; }
+
+
+    /* ============================================================
+       FLOATING BUTTONS
+    ============================================================ */
+    .float-wrap {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 900;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .btn-whatsapp {
+      width: 58px;
+      height: 58px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      font-size: 1.6rem;
+      box-shadow: 0 6px 20px rgba(37,211,102,.45);
+      transition: transform var(--transition), box-shadow var(--transition);
+      animation: waPulse 3s ease-in-out infinite;
+    }
+    .btn-whatsapp:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 30px rgba(37,211,102,.6);
+      animation: none;
+    }
+
+    @keyframes waPulse {
+      0%, 100% { box-shadow: 0 6px 20px rgba(37,211,102,.45); }
+      50%       { box-shadow: 0 6px 30px rgba(37,211,102,.7), 0 0 0 8px rgba(37,211,102,.12); }
+    }
+
+    .wa-tooltip {
+      background: var(--color-dark);
+      color: var(--color-white);
+      font-size: .78rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 50px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(8px);
+      transition: all var(--transition);
+      pointer-events: none;
+    }
+
+    .float-wrap:hover .wa-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .btn-scroll-top {
+      width: 44px;
+      height: 44px;
+      background: var(--color-deep-blue);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      font-size: .95rem;
+      box-shadow: var(--shadow-sm);
+      opacity: 0;
+      pointer-events: none;
+      transition: all var(--transition);
+    }
+
+    .btn-scroll-top.visible {
+      opacity: 1;
+      pointer-events: all;
+    }
+    .btn-scroll-top:hover { background: var(--color-gold-dark); transform: translateY(-3px); }
+
+
+    /* ============================================================
+       NOTIFICATION TOAST
+    ============================================================ */
+    .toast {
+      position: fixed;
+      bottom: 100px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--color-deep-blue);
+      color: var(--color-white);
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-size: .88rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transition: all .4s ease;
+      pointer-events: none;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .toast i { color: #4ade80; }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+
+    /* ============================================================
+       RESPONSIVE
+    ============================================================ */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+      .contacto-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    @media (max-width: 768px) {
+      .nav { display: none; }
+      .btn-reserve { display: none; }
+      .hamburger { display: flex; }
+
+      .hero-title { font-size: clamp(2.2rem, 10vw, 3rem); }
+
+      .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+
+      .form-row { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: auto; }
+
+      .contact-form { padding: 32px 24px; }
+
+      .float-wrap { bottom: 20px; right: 20px; }
+    }
+
+    @media (max-width: 500px) {
+      .hero-ctas { flex-direction: column; }
+      .hero-ctas .btn { justify-content: center; text-align: center; }
+      .checkin-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header id="header">
+    <div class="container header-inner">
+
+      <a href="#inicio" class="logo" aria-label="Gran Hotel Casablanca – Inicio">
+        <span class="logo-main">Gran Hotel Casablanca</span>
+        <span class="logo-sub">Villa Carlos Paz &bull; Córdoba</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#instalaciones">Instalaciones</a>
+        <a href="#galeria">Galería</a>
+        <a href="#habitaciones">Habitaciones</a>
+        <a href="#turismo">Turismo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.instagram.com/casablancahotel.vcp"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="header-ig"
+           aria-label="Instagram Gran Hotel Casablanca">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#habitaciones" class="btn btn-gold btn-reserve">
+          <i class="fa-regular fa-calendar"></i> Reservar ahora
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <a href="#inicio"        class="mobile-link">Inicio</a>
+    <a href="#instalaciones" class="mobile-link">Instalaciones</a>
+    <a href="#galeria"       class="mobile-link">Galería</a>
+    <a href="#habitaciones"  class="mobile-link">Habitaciones</a>
+    <a href="#turismo"       class="mobile-link">Turismo</a>
+    <a href="#contacto"      class="mobile-link">Contacto</a>
+    <a href="#habitaciones"  class="btn btn-gold mobile-link">
+      <i class="fa-regular fa-calendar"></i> Reservar ahora
+    </a>
+  </div>
+
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="inicio" aria-label="Inicio – Gran Hotel Casablanca">
+
+    <div class="hero-bg" role="img" aria-label="Piscina al aire libre del Gran Hotel Casablanca con vista al Lago San Roque"></div>
+
+    <div class="container hero-content">
+
+      <div class="hero-badge">
+        <i class="fa-solid fa-star"></i>
+        Hotel 3 Estrellas &bull; Villa Carlos Paz
+      </div>
+
+      <h1 class="hero-title">
+        Gran Hotel<br><span>Casablanca</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Tu descanso ideal en Villa Carlos Paz. Un hotel que combina el encanto de la
+        arquitectura clásica con el confort contemporáneo, a pasos del Lago San Roque
+        y cerca de todo.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#habitaciones" class="btn btn-gold">
+          <i class="fa-regular fa-calendar-check"></i> Reservá tu lugar ahora
+        </a>
+        <a href="#instalaciones" class="btn btn-white">
+          <i class="fa-solid fa-magnifying-glass"></i> Conocé el hotel
+        </a>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Descubrí más</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       CHECK-IN / CHECK-OUT
+  ============================================================ -->
+  <section id="checkin" aria-label="Horarios de check-in y check-out">
+    <div class="container">
+      <div class="checkin-grid">
+
+        <div class="checkin-item">
+          <div class="checkin-icon"><i class="fa-solid fa-arrow-right-to-bracket"></i></div>
+          <span class="checkin-label">Check-in</span>
+          <span class="checkin-value">14:00 hs</span>
+          <span class="checkin-note">Registro de entrada</span>
+        </div>
+
+        <div class="checkin-item">
+          <div class="checkin-icon"><i class="fa-solid fa-arrow-right-from-bracket"></i></div>
+          <span class="checkin-label">Check-out</span>
+          <span class="checkin-value">10:00 hs</span>
+          <span class="checkin-note">Registro de salida</span>
+        </div>
+
+        <div class="checkin-item">
+          <div class="checkin-icon"><i class="fa-solid fa-mug-hot"></i></div>
+          <span class="checkin-label">Desayuno Buffet</span>
+          <span class="checkin-value">Incluido</span>
+          <span class="checkin-note">En todas las tarifas</span>
+        </div>
+
+        <div class="checkin-item">
+          <div class="checkin-icon"><i class="fa-solid fa-bed"></i></div>
+          <span class="checkin-label">Habitaciones</span>
+          <span class="checkin-value">+60</span>
+          <span class="checkin-note">Amplias y renovadas</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       INSTALACIONES
+  ============================================================ -->
+  <section id="instalaciones" aria-label="Nuestras instalaciones">
+    <div class="container">
+
+      <div style="text-align:center;">
+        <span class="section-tag">Lo que ofrecemos</span>
+        <h2 class="section-title center">Nuestras Instalaciones</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle center">
+          En Gran Hotel Casablanca pensamos en cada detalle para que vivas una estadía
+          única y confortable en las sierras.
+        </p>
+      </div>
+
+      <div class="amenities-grid">
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3 class="amenity-name">Desayuno Buffet</h3>
+          <p class="amenity-desc">Rico desayuno buffet incluido en todas nuestras tarifas para comenzar el día con energía.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-person-swimming"></i></div>
+          <h3 class="amenity-name">Piscina &amp; Solárium</h3>
+          <p class="amenity-desc">Piscina al aire libre con amplio solárium para disfrutar bajo el sol serrano.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+          <h3 class="amenity-name">Restaurante &amp; Bar</h3>
+          <p class="amenity-desc">Restaurante y bar junto a la pileta con propuesta gastronómica regional y de autor.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-baseball-bat-ball"></i></div>
+          <h3 class="amenity-name">Cancha de Tenis</h3>
+          <p class="amenity-desc">Cancha exterior de tenis para los amantes del deporte al aire libre.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-bell-concierge"></i></div>
+          <h3 class="amenity-name">Recepción 24 hs</h3>
+          <p class="amenity-desc">Nuestro equipo de conserjería está disponible las 24 horas para atender cada necesidad.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-wifi"></i></div>
+          <h3 class="amenity-name">Wi-Fi Gratuito</h3>
+          <p class="amenity-desc">Conexión Wi-Fi de alta velocidad en todas las zonas comunes del hotel.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-car"></i></div>
+          <h3 class="amenity-name">Estacionamiento</h3>
+          <p class="amenity-desc">Estacionamiento propio para que llegues con total comodidad y tranquilidad.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon"><i class="fa-solid fa-broom"></i></div>
+          <h3 class="amenity-name">Limpieza Diaria</h3>
+          <p class="amenity-desc">Servicio de limpieza y mucama todos los días para mantener tu habitación impecable.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       GALERÍA (anchor)
+  ============================================================ -->
+  <section id="galeria" style="padding:100px 0; background: var(--color-deep-blue);" aria-label="Galería del hotel">
+    <div class="container">
+
+      <div style="text-align:center; margin-bottom:48px;">
+        <span class="section-tag" style="color:var(--color-gold-light);">Imágenes del hotel</span>
+        <h2 class="section-title center" style="color:var(--color-white);">Galería</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle center" style="color:rgba(255,255,255,.65);">
+          Descubrí los rincones del Gran Hotel Casablanca. Arquitectura clásica,
+          espacios modernos y el entorno natural de Villa Carlos Paz.
+        </p>
+      </div>
+
+      <div style="
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 220px 220px;
+        gap: 12px;
+      ">
+        <!-- Main large image -->
+        <div style="grid-row: 1 / 3; border-radius: var(--radius-md); overflow: hidden; position:relative;">
+          <img
+            src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4622/462296/462296226/image-villa-carlos-paz-gran-hotel-casablanca-2.JPEG"
+            alt="Piscina del Gran Hotel Casablanca"
+            style="width:100%;height:100%;object-fit:cover;transition:.5s ease;"
+            onmouseover="this.style.transform='scale(1.04)'"
+            onmouseout="this.style.transform='scale(1)'"
+          >
+          <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(26,58,74,.5),transparent);pointer-events:none;"></div>
+        </div>
+
+        <div style="border-radius: var(--radius-md); overflow: hidden;">
+          <img
+            src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4622/462296/462296331/image-villa-carlos-paz-gran-hotel-casablanca-33.JPEG"
+            alt="Habitación del hotel"
+            style="width:100%;height:100%;object-fit:cover;transition:.5s ease;"
+            onmouseover="this.style.transform='scale(1.04)'"
+            onmouseout="this.style.transform='scale(1)'"
+          >
+        </div>
+
+        <div style="border-radius: var(--radius-md); overflow: hidden;">
+          <img
+            src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4622/462296/462296265/image-villa-carlos-paz-gran-hotel-casablanca-32.JPEG"
+            alt="Desayuno buffet"
+            style="width:100%;height:100%;object-fit:cover;transition:.5s ease;"
+            onmouseover="this.style.transform='scale(1.04)'"
+            onmouseout="this.style.transform='scale(1)'"
+          >
+        </div>
+
+        <div style="border-radius: var(--radius-md); overflow: hidden;">
+          <img
+            src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4622/462296/462296820/image-villa-carlos-paz-gran-hotel-casablanca-5.JPEG"
+            alt="Vista a las sierras de Córdoba"
+            style="width:100%;height:100%;object-fit:cover;transition:.5s ease;"
+            onmouseover="this.style.transform='scale(1.04)'"
+            onmouseout="this.style.transform='scale(1)'"
+          >
+        </div>
+
+        <div style="border-radius: var(--radius-md); overflow: hidden;">
+          <img
+            src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4622/462298/462298674/image-villa-carlos-paz-gran-hotel-casablanca-25.JPEG"
+            alt="Bar junto a la piscina"
+            style="width:100%;height:100%;object-fit:cover;transition:.5s ease;"
+            onmouseover="this.style.transform='scale(1.04)'"
+            onmouseout="this.style.transform='scale(1)'"
+          >
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       HABITACIONES
+  ============================================================ -->
+  <section id="habitaciones" aria-label="Nuestras habitaciones">
+    <div class="container">
+
+      <div style="text-align:center;">
+        <span class="section-tag">Alojamiento</span>
+        <h2 class="section-title center">Nuestras Habitaciones</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle center">
+          Contamos con más de 60 habitaciones amplias y renovadas. Todas equipadas con
+          aire acondicionado, TV por cable, baño privado y todo el confort.
+        </p>
+      </div>
+
+      <div class="rooms-grid">
+
+        <!-- Estándar -->
+        <article class="room-card">
+          <div class="room-img">
+            <img
+              src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4623/462301/462301449/image-villa-carlos-paz-gran-hotel-casablanca-10.JPEG"
+              alt="Habitación Estándar Gran Hotel Casablanca"
+              loading="lazy"
+            >
+            <span class="room-badge">Estándar</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-name">Habitación Estándar</h3>
+            <p class="room-desc">
+              Funcional y cálida, ideal para tu descanso. Disponible en configuración
+              matrimonial o camas individuales.
+            </p>
+            <div class="room-features">
+              <span class="room-feature"><i class="fa-solid fa-snowflake"></i> Aire acondicionado</span>
+              <span class="room-feature"><i class="fa-solid fa-tv"></i> TV cable</span>
+              <span class="room-feature"><i class="fa-solid fa-shower"></i> Baño privado</span>
+              <span class="room-feature"><i class="fa-solid fa-wifi"></i> Wi-Fi</span>
+            </div>
+            <a href="#contacto" class="btn btn-gold" style="width:100%; justify-content:center;">
+              <i class="fa-regular fa-calendar-check"></i> Reservar ahora
+            </a>
+          </div>
+        </article>
+
+        <!-- Superior -->
+        <article class="room-card">
+          <div class="room-img">
+            <img
+              src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4623/462301/462301470/image-villa-carlos-paz-gran-hotel-casablanca-26.JPEG"
+              alt="Habitación Superior Gran Hotel Casablanca"
+              loading="lazy"
+            >
+            <span class="room-badge" style="background: var(--color-teal);">Superior</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-name">Habitación Superior</h3>
+            <p class="room-desc">
+              Mayor amplitud y confort, algunas con balcón privado y hermosas vistas
+              al lago o a nuestras piscinas.
+            </p>
+            <div class="room-features">
+              <span class="room-feature"><i class="fa-solid fa-snowflake"></i> Aire acondicionado</span>
+              <span class="room-feature"><i class="fa-solid fa-tv"></i> TV cable</span>
+              <span class="room-feature"><i class="fa-solid fa-door-open"></i> Balcón</span>
+              <span class="room-feature"><i class="fa-solid fa-mountain-sun"></i> Vista lago</span>
+            </div>
+            <a href="#contacto" class="btn btn-gold" style="width:100%; justify-content:center;">
+              <i class="fa-regular fa-calendar-check"></i> Reservar ahora
+            </a>
+          </div>
+        </article>
+
+        <!-- Familiar -->
+        <article class="room-card">
+          <div class="room-img">
+            <img
+              src="https://gran-casablanca.allcordobahotels.com/data/Images/OriginalPhoto/4623/462301/462301500/image-villa-carlos-paz-gran-hotel-casablanca-11.JPEG"
+              alt="Habitación Familiar Gran Hotel Casablanca"
+              loading="lazy"
+            >
+            <span class="room-badge" style="background: var(--color-gold-dark);">Familiar</span>
+          </div>
+          <div class="room-body">
+            <h3 class="room-name">Habitación Familiar</h3>
+            <p class="room-desc">
+              Capacidad ideal para disfrutar en familia con todo el espacio y los
+              servicios necesarios para una estadía perfecta.
+            </p>
+            <div class="room-features">
+              <span class="room-feature"><i class="fa-solid fa-snowflake"></i> Aire acondicionado</span>
+              <span class="room-feature"><i class="fa-solid fa-users"></i> Para familias</span>
+              <span class="room-feature"><i class="fa-solid fa-tv"></i> TV cable</span>
+              <span class="room-feature"><i class="fa-solid fa-shower"></i> Baño privado</span>
+            </div>
+            <a href="#contacto" class="btn btn-gold" style="width:100%; justify-content:center;">
+              <i class="fa-regular fa-calendar-check"></i> Reservar ahora
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TURISMO
+  ============================================================ -->
+  <section id="turismo" aria-label="Turismo en Villa Carlos Paz">
+    <div class="container">
+
+      <div style="text-align:center;">
+        <span class="section-tag">Explorá la región</span>
+        <h2 class="section-title center">Descubrí Villa Carlos Paz</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle center">
+          Desde el hotel tenés acceso inmediato a los mejores atractivos turísticos
+          de las Sierras de Córdoba. ¡La aventura empieza a pasos de tu habitación!
+        </p>
+      </div>
+
+      <div class="turismo-grid">
+
+        <div class="turismo-card">
+          <img
+            src="lago.webp"
+            alt="Lago San Roque, Villa Carlos Paz"
+            loading="lazy"
+          >
+          <div class="turismo-overlay">
+            <div class="turismo-icon"><i class="fa-solid fa-water"></i></div>
+            <h3 class="turismo-title">Lago San Roque</h3>
+            <p class="turismo-desc">
+              A pocos minutos del hotel, ideal para paseos, deportes náuticos y
+              disfrutar del paisaje serrano.
+            </p>
+            <span class="turismo-km"><i class="fa-solid fa-location-dot"></i> A metros del hotel</span>
+          </div>
+        </div>
+
+        <div class="turismo-card">
+          <img
+            src="cucu.webp"
+            alt="El Reloj Cucú de Villa Carlos Paz"
+            loading="lazy"
+          >
+          <div class="turismo-overlay">
+            <div class="turismo-icon"><i class="fa-solid fa-clock"></i></div>
+            <h3 class="turismo-title">El Reloj Cucú</h3>
+            <p class="turismo-desc">
+              Un clásico indiscutido de la ciudad, ícono turístico reconocido en toda
+              la Argentina. Ubicado a solo 1.5 km del hotel.
+            </p>
+            <span class="turismo-km"><i class="fa-solid fa-location-dot"></i> 1.5 km del hotel</span>
+          </div>
+        </div>
+
+        <div class="turismo-card">
+          <img
+            src="sierras.webp"
+            alt="Sierras de Córdoba – Paseos serranos"
+            loading="lazy"
+          >
+          <div class="turismo-overlay">
+            <div class="turismo-icon"><i class="fa-solid fa-mountain"></i></div>
+            <h3 class="turismo-title">Paseos Serranos</h3>
+            <p class="turismo-desc">
+              Descubrí la naturaleza, los ríos y los paisajes únicos de las Sierras
+              de Córdoba en circuitos para toda la familia.
+            </p>
+            <span class="turismo-km"><i class="fa-solid fa-location-dot"></i> Alrededor del hotel</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACTO
+  ============================================================ -->
+  <section id="contacto" aria-label="Contacto y ubicación">
+    <div class="container">
+
+      <div style="text-align:center; margin-bottom:56px;">
+        <span class="section-tag">Estamos para ayudarte</span>
+        <h2 class="section-title center">Contactá con nosotros</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle center">
+          ¿Tenés alguna consulta o querés hacer una reserva? Completá el formulario
+          y nos ponemos en contacto a la brevedad.
+        </p>
+      </div>
+
+      <div class="contacto-grid">
+
+        <!-- Form -->
+        <div class="contact-form" role="form" aria-label="Formulario de contacto">
+          <h3 style="font-family:var(--font-title);font-size:1.4rem;color:var(--color-deep-blue);margin-bottom:28px;">
+            Envianos tu consulta
+          </h3>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="given-name">
+              </div>
+              <div class="form-group">
+                <label for="apellido">Apellido *</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+54 9 11 0000-0000" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-group full">
+              <label for="consulta">Su consulta *</label>
+              <textarea id="consulta" name="consulta" placeholder="Contanos en qué podemos ayudarte, fechas de estadía, tipo de habitación que necesitás…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-teal form-submit">
+              <i class="fa-solid fa-paper-plane"></i> Enviar consulta
+            </button>
+          </form>
+        </div>
+
+        <!-- Info + Map -->
+        <div class="contact-info-panel">
+
+          <div>
+            <span class="section-tag" style="text-align:left;">Información de contacto</span>
+            <h3 class="section-title" style="font-size:1.8rem; text-align:left; margin-bottom:8px;">
+              Encontranos en<br>Villa Carlos Paz
+            </h3>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-item-body">
+              <label>Dirección</label>
+              <p>Bv. Sarmiento 1001<br>5152 Villa Carlos Paz, Córdoba, Argentina</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div class="contact-item-body">
+              <label>Instagram</label>
+              <a href="https://www.instagram.com/casablancahotel.vcp"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                @casablancahotel.vcp
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="contact-item-body">
+              <label>WhatsApp</label>
+              <a href="https://wa.me/5493541000000?text=Hola!%20Quisiera%20hacer%20una%20consulta%20sobre%20el%20Gran%20Hotel%20Casablanca"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Consultá por WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Google Maps -->
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3384.456!2d-64.4967!3d-31.4175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBv.+Sarmiento+1001%2C+Villa+Carlos+Paz%2C+C%C3%B3rdoba!5e0!3m2!1ses!2sar!4v1680000000000!5m2!1ses!2sar"
+              title="Ubicación Gran Hotel Casablanca – Bv. Sarmiento 1001, Villa Carlos Paz"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-col footer-brand">
+          <div class="logo">
+            <span class="logo-main">Gran Hotel Casablanca</span>
+            <span class="logo-sub">Villa Carlos Paz &bull; Córdoba</span>
+          </div>
+          <p>
+            Un hotel 3 estrellas que combina el encanto de la arquitectura clásica
+            con el confort contemporáneo, a pasos del Lago San Roque.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/casablancahotel.vcp"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram Gran Hotel Casablanca">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/5493541000000"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="WhatsApp Gran Hotel Casablanca">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="footer-col">
+          <h4>Links rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#instalaciones">Instalaciones</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#habitaciones">Habitaciones</a></li>
+            <li><a href="#turismo">Turismo</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Habitaciones -->
+        <div class="footer-col">
+          <h4>Habitaciones</h4>
+          <ul class="footer-links">
+            <li><a href="#habitaciones">Habitación Estándar</a></li>
+            <li><a href="#habitaciones">Habitación Superior</a></li>
+            <li><a href="#habitaciones">Habitación Familiar</a></li>
+            <li><a href="#checkin">Check-in / Check-out</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p style="font-size:.85rem;color:rgba(255,255,255,.55);margin-bottom:18px;line-height:1.65;">
+            Suscribite y recibí ofertas exclusivas, promociones de temporada y
+            novedades del hotel directo en tu email.
+          </p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <input type="email" placeholder="tu@email.com" required aria-label="Email para newsletter">
+            <button type="submit" aria-label="Suscribirse al newsletter">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+          <p class="newsletter-note">Sin spam. Podés cancelar cuando quieras.</p>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="year"></span> Gran Hotel Casablanca. Todos los derechos reservados.
+          &bull; Bv. Sarmiento 1001, Villa Carlos Paz, Córdoba.
+        </p>
+        <div class="footer-stars" aria-label="Hotel 3 estrellas">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       FLOATING BUTTONS
+  ============================================================ -->
+  <div class="float-wrap">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <span class="wa-tooltip">Consultá por WhatsApp</span>
+      <a href="https://wa.me/5493541000000?text=Hola!%20Quisiera%20consultar%20sobre%20el%20Gran%20Hotel%20Casablanca"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn-whatsapp"
+         aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+    <button class="btn-scroll-top" id="scrollTop" aria-label="Volver al inicio">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
+  </div>
+
+
+  <!-- ============================================================
+       TOAST NOTIFICATION
+  ============================================================ -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <i class="fa-solid fa-check-circle"></i>
+    <span id="toastMsg"></span>
+  </div>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    // ─── Copyright year ─────────────────────────────────────────
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+
+    // ─── Sticky header ──────────────────────────────────────────
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    }, { passive: true });
+
+
+    // ─── Hamburger / mobile nav ─────────────────────────────────
+    const hamburger  = document.getElementById('hamburger');
+    const mobileNav  = document.getElementById('mobileNav');
+    const mobileLinks = mobileNav.querySelectorAll('.mobile-link');
+
+    hamburger.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', false);
+        document.body.style.overflow = '';
+      });
+    });
+
+
+    // ─── Scroll-to-top button ───────────────────────────────────
+    const scrollTopBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+    }, { passive: true });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+
+    // ─── Toast helper ───────────────────────────────────────────
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3800);
+    }
+
+
+    // ─── Contact form ───────────────────────────────────────────
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nombre   = this.nombre.value.trim();
+      const apellido = this.apellido.value.trim();
+      const email    = this.email.value.trim();
+      const consulta = this.consulta.value.trim();
+
+      if (!nombre || !apellido || !email || !consulta) {
+        showToast('Por favor completá todos los campos obligatorios.');
+        return;
+      }
+
+      const emailRx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRx.test(email)) {
+        showToast('Por favor ingresá un email válido.');
+        return;
+      }
+
+      // Success feedback
+      const btn = this.querySelector('.form-submit');
+      btn.innerHTML = '<i class="fa-solid fa-check"></i> ¡Consulta enviada!';
+      btn.style.background = 'linear-gradient(135deg, #4ade80, #16a34a)';
+      btn.disabled = true;
+
+      showToast('¡Gracias ' + nombre + '! Nos pondremos en contacto pronto.');
+
+      setTimeout(() => {
+        this.reset();
+        btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Enviar consulta';
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 3500);
+    });
+
+
+    // ─── Newsletter form ─────────────────────────────────────────
+    document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email = this.querySelector('input[type="email"]').value.trim();
+      if (!email) return;
+      this.reset();
+      showToast('¡Suscripción exitosa! Bienvenido/a al newsletter.');
+    });
+
+
+    // ─── Intersection Observer – fade-in cards ──────────────────
+    const observeTargets = document.querySelectorAll(
+      '.amenity-card, .room-card, .turismo-card, .checkin-item, .contact-item'
+    );
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = entry.target.style.transform
+            ? entry.target.style.transform.replace('translateY(32px)', 'translateY(0)')
+            : '';
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    observeTargets.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform += ' translateY(32px)';
+      el.style.transition += ', opacity .5s ease, transform .5s ease';
+      io.observe(el);
+    });
+
+
+    // ─── Active nav link on scroll ───────────────────────────────
+    const sections  = document.querySelectorAll('section[id], div[id]');
+    const navLinks  = document.querySelectorAll('.nav a');
+
+    const navObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(a => {
+            a.style.color = a.getAttribute('href') === '#' + entry.target.id
+              ? 'var(--color-gold-light)'
+              : '';
+          });
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(s => navObserver.observe(s));
+
+  </script>
+
+</body>
+</html>
